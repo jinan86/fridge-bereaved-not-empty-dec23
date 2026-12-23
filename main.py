@@ -38,6 +38,10 @@ def validate(text):
         raise ValueError("entry must end on the helpless glow")
     if text.count(".") != 1:
         raise ValueError("entry must be exactly one sentence")
+    if text.count("bereaved") != 1 or text.count("snacks") != 1:
+        raise ValueError("entry must grieve once, over the snacks once")
+    if "2 AM" in text or "fridge" in text.lower():
+        raise ValueError("entry must show the fridge, not label it")
     return text
 
 
